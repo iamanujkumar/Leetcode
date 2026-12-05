@@ -235,6 +235,7 @@
 | [3447-clear-digits](https://github.com/iamanujkumar/Leetcode/tree/master/3447-clear-digits) |
 | [3451-string-compression-iii](https://github.com/iamanujkumar/Leetcode/tree/master/3451-string-compression-iii) |
 | [3455-minimum-length-of-string-after-operations](https://github.com/iamanujkumar/Leetcode/tree/master/3455-minimum-length-of-string-after-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/iamanujkumar/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3617-find-the-original-typed-string-i](https://github.com/iamanujkumar/Leetcode/tree/master/3617-find-the-original-typed-string-i) |
 | [3618-find-the-original-typed-string-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3618-find-the-original-typed-string-ii) |
@@ -1182,6 +1183,7 @@
 | [3001-apply-operations-to-maximize-score](https://github.com/iamanujkumar/Leetcode/tree/master/3001-apply-operations-to-maximize-score) |
 | [3181-find-building-where-alice-and-bob-can-meet](https://github.com/iamanujkumar/Leetcode/tree/master/3181-find-building-where-alice-and-bob-can-meet) |
 | [3447-clear-digits](https://github.com/iamanujkumar/Leetcode/tree/master/3447-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/iamanujkumar/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/iamanujkumar/Leetcode/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
 ## Greedy
 |  |
@@ -1563,6 +1565,7 @@
 | [3447-clear-digits](https://github.com/iamanujkumar/Leetcode/tree/master/3447-clear-digits) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/iamanujkumar/Leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/iamanujkumar/Leetcode/tree/master/3555-final-array-state-after-k-multiplication-operations-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/iamanujkumar/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/iamanujkumar/Leetcode/tree/master/3600-find-the-k-th-character-in-string-game-i) |
 ## Union Find
 |  |
