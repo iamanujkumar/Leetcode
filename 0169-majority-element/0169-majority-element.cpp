@@ -5,11 +5,15 @@ public:
         for(int i=0;i<nums.size();i++){
             mp[nums[i]]++;
         }
+
+        int maxi=0;
+        int ans=0;
         for(auto it:mp){
-            if(it.second>(nums.size()/2)){
-                return it.first;
+            if(it.second > maxi){
+                ans = it.first;
+                maxi = it.second;
             }
         }
-        return -1;
+        return ans;
     }
 };
