@@ -960,6 +960,7 @@
 | [3827-implement-router](https://github.com/iamanujkumar/Leetcode/tree/master/3827-implement-router) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/iamanujkumar/Leetcode/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
 | [3863-power-grid-maintenance](https://github.com/iamanujkumar/Leetcode/tree/master/3863-power-grid-maintenance) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/iamanujkumar/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/iamanujkumar/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Bit Manipulation
 |  |
@@ -1770,6 +1771,7 @@
 | [3459-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3459-find-the-minimum-area-to-cover-all-ones-ii) |
 | [3548-find-the-count-of-good-integers](https://github.com/iamanujkumar/Leetcode/tree/master/3548-find-the-count-of-good-integers) |
 | [3683-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/iamanujkumar/Leetcode/tree/master/3683-find-the-lexicographically-largest-string-from-the-box-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/iamanujkumar/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/iamanujkumar/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Monotonic Queue
 |  |
