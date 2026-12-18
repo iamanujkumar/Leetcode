@@ -642,6 +642,7 @@
 | [3143-longest-unequal-adjacent-groups-subsequence-i](https://github.com/iamanujkumar/Leetcode/tree/master/3143-longest-unequal-adjacent-groups-subsequence-i) |
 | [3233-maximize-the-number-of-partitions-after-operations](https://github.com/iamanujkumar/Leetcode/tree/master/3233-maximize-the-number-of-partitions-after-operations) |
 | [3307-find-the-maximum-sum-of-node-values](https://github.com/iamanujkumar/Leetcode/tree/master/3307-find-the-maximum-sum-of-node-values) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/iamanujkumar/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3618-find-the-original-typed-string-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3618-find-the-original-typed-string-ii) |
 | [3629-total-characters-in-string-after-transformations-i](https://github.com/iamanujkumar/Leetcode/tree/master/3629-total-characters-in-string-after-transformations-i) |
 | [3630-total-characters-in-string-after-transformations-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3630-total-characters-in-string-after-transformations-ii) |
@@ -934,6 +935,7 @@
 | [3461-find-the-minimum-area-to-cover-all-ones-i](https://github.com/iamanujkumar/Leetcode/tree/master/3461-find-the-minimum-area-to-cover-all-ones-i) |
 | [3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/iamanujkumar/Leetcode/tree/master/3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3483-alternating-groups-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3483-alternating-groups-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/iamanujkumar/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/iamanujkumar/Leetcode/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/iamanujkumar/Leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3517-shortest-distance-after-road-addition-queries-i](https://github.com/iamanujkumar/Leetcode/tree/master/3517-shortest-distance-after-road-addition-queries-i) |
@@ -1667,6 +1669,7 @@
 | [3427-special-array-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3427-special-array-ii) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/iamanujkumar/Leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/iamanujkumar/Leetcode/tree/master/3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/iamanujkumar/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3618-find-the-original-typed-string-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3618-find-the-original-typed-string-ii) |
 | [3639-zero-array-transformation-i](https://github.com/iamanujkumar/Leetcode/tree/master/3639-zero-array-transformation-i) |
 | [3643-zero-array-transformation-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3643-zero-array-transformation-ii) |
@@ -1861,4 +1864,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/iamanujkumar/Leetcode/tree/master/0169-majority-element) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/iamanujkumar/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
