@@ -238,6 +238,7 @@
 | [3447-clear-digits](https://github.com/iamanujkumar/Leetcode/tree/master/3447-clear-digits) |
 | [3451-string-compression-iii](https://github.com/iamanujkumar/Leetcode/tree/master/3451-string-compression-iii) |
 | [3455-minimum-length-of-string-after-operations](https://github.com/iamanujkumar/Leetcode/tree/master/3455-minimum-length-of-string-after-operations) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/iamanujkumar/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/iamanujkumar/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3617-find-the-original-typed-string-i](https://github.com/iamanujkumar/Leetcode/tree/master/3617-find-the-original-typed-string-i) |
@@ -408,6 +409,7 @@
 | [3455-minimum-length-of-string-after-operations](https://github.com/iamanujkumar/Leetcode/tree/master/3455-minimum-length-of-string-after-operations) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/iamanujkumar/Leetcode/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/iamanujkumar/Leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/iamanujkumar/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3548-find-the-count-of-good-integers](https://github.com/iamanujkumar/Leetcode/tree/master/3548-find-the-count-of-good-integers) |
 | [3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3583-count-special-triplets](https://github.com/iamanujkumar/Leetcode/tree/master/3583-count-special-triplets) |
@@ -483,6 +485,7 @@
 | [3307-find-the-maximum-sum-of-node-values](https://github.com/iamanujkumar/Leetcode/tree/master/3307-find-the-maximum-sum-of-node-values) |
 | [3321-type-of-triangle](https://github.com/iamanujkumar/Leetcode/tree/master/3321-type-of-triangle) |
 | [3430-count-days-without-meetings](https://github.com/iamanujkumar/Leetcode/tree/master/3430-count-days-without-meetings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/iamanujkumar/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3647-zero-array-transformation-iii](https://github.com/iamanujkumar/Leetcode/tree/master/3647-zero-array-transformation-iii) |
 | [3657-check-if-grid-can-be-cut-into-sections](https://github.com/iamanujkumar/Leetcode/tree/master/3657-check-if-grid-can-be-cut-into-sections) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/iamanujkumar/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -1255,6 +1258,7 @@
 | [3195-separate-black-and-white-balls](https://github.com/iamanujkumar/Leetcode/tree/master/3195-separate-black-and-white-balls) |
 | [3276-minimum-number-of-pushes-to-type-word-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3276-minimum-number-of-pushes-to-type-word-ii) |
 | [3307-find-the-maximum-sum-of-node-values](https://github.com/iamanujkumar/Leetcode/tree/master/3307-find-the-maximum-sum-of-node-values) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/iamanujkumar/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3647-zero-array-transformation-iii](https://github.com/iamanujkumar/Leetcode/tree/master/3647-zero-array-transformation-iii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/iamanujkumar/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/iamanujkumar/Leetcode/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
@@ -1465,6 +1469,7 @@
 | [3267-find-longest-special-substring-that-occurs-thrice-i](https://github.com/iamanujkumar/Leetcode/tree/master/3267-find-longest-special-substring-that-occurs-thrice-i) |
 | [3276-minimum-number-of-pushes-to-type-word-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3276-minimum-number-of-pushes-to-type-word-ii) |
 | [3455-minimum-length-of-string-after-operations](https://github.com/iamanujkumar/Leetcode/tree/master/3455-minimum-length-of-string-after-operations) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/iamanujkumar/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3583-count-special-triplets](https://github.com/iamanujkumar/Leetcode/tree/master/3583-count-special-triplets) |
 | [3629-total-characters-in-string-after-transformations-i](https://github.com/iamanujkumar/Leetcode/tree/master/3629-total-characters-in-string-after-transformations-i) |
 | [3630-total-characters-in-string-after-transformations-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3630-total-characters-in-string-after-transformations-ii) |
