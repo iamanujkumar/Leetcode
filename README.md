@@ -206,6 +206,7 @@
 | [2221-check-if-a-parentheses-string-can-be-valid](https://github.com/iamanujkumar/Leetcode/tree/master/2221-check-if-a-parentheses-string-can-be-valid) |
 | [2232-adding-spaces-to-a-string](https://github.com/iamanujkumar/Leetcode/tree/master/2232-adding-spaces-to-a-string) |
 | [2260-divide-a-string-into-groups-of-size-k](https://github.com/iamanujkumar/Leetcode/tree/master/2260-divide-a-string-into-groups-of-size-k) |
+| [2262-total-appeal-of-a-string](https://github.com/iamanujkumar/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/iamanujkumar/Leetcode/tree/master/2292-counting-words-with-a-given-prefix) |
 | [2300-construct-string-with-repeat-limit](https://github.com/iamanujkumar/Leetcode/tree/master/2300-construct-string-with-repeat-limit) |
 | [2301-match-substring-after-replacement](https://github.com/iamanujkumar/Leetcode/tree/master/2301-match-substring-after-replacement) |
@@ -377,6 +378,7 @@
 | [2174-next-greater-numerically-balanced-number](https://github.com/iamanujkumar/Leetcode/tree/master/2174-next-greater-numerically-balanced-number) |
 | [2215-finding-3-digit-even-numbers](https://github.com/iamanujkumar/Leetcode/tree/master/2215-finding-3-digit-even-numbers) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/iamanujkumar/Leetcode/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
+| [2262-total-appeal-of-a-string](https://github.com/iamanujkumar/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/iamanujkumar/Leetcode/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2300-construct-string-with-repeat-limit](https://github.com/iamanujkumar/Leetcode/tree/master/2300-construct-string-with-repeat-limit) |
 | [2301-match-substring-after-replacement](https://github.com/iamanujkumar/Leetcode/tree/master/2301-match-substring-after-replacement) |
@@ -635,6 +637,7 @@
 | [2090-number-of-ways-to-arrive-at-destination](https://github.com/iamanujkumar/Leetcode/tree/master/2090-number-of-ways-to-arrive-at-destination) |
 | [2164-two-best-non-overlapping-events](https://github.com/iamanujkumar/Leetcode/tree/master/2164-two-best-non-overlapping-events) |
 | [2262-solving-questions-with-brainpower](https://github.com/iamanujkumar/Leetcode/tree/master/2262-solving-questions-with-brainpower) |
+| [2262-total-appeal-of-a-string](https://github.com/iamanujkumar/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2395-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/iamanujkumar/Leetcode/tree/master/2395-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [2408-number-of-people-aware-of-a-secret](https://github.com/iamanujkumar/Leetcode/tree/master/2408-number-of-people-aware-of-a-secret) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/iamanujkumar/Leetcode/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
