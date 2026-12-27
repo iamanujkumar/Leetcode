@@ -513,6 +513,7 @@
 | [0564-find-the-closest-palindrome](https://github.com/iamanujkumar/Leetcode/tree/master/0564-find-the-closest-palindrome) |
 | [0592-fraction-addition-and-subtraction](https://github.com/iamanujkumar/Leetcode/tree/master/0592-fraction-addition-and-subtraction) |
 | [0670-maximum-swap](https://github.com/iamanujkumar/Leetcode/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/iamanujkumar/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/iamanujkumar/Leetcode/tree/master/0679-24-game) |
 | [0797-rabbits-in-forest](https://github.com/iamanujkumar/Leetcode/tree/master/0797-rabbits-in-forest) |
 | [0830-largest-triangle-area](https://github.com/iamanujkumar/Leetcode/tree/master/0830-largest-triangle-area) |
@@ -986,6 +987,7 @@
 | [0287-find-the-duplicate-number](https://github.com/iamanujkumar/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/iamanujkumar/Leetcode/tree/master/0342-power-of-four) |
 | [0476-number-complement](https://github.com/iamanujkumar/Leetcode/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/iamanujkumar/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/iamanujkumar/Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1386-cinema-seat-allocation](https://github.com/iamanujkumar/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1435-xor-queries-of-a-subarray](https://github.com/iamanujkumar/Leetcode/tree/master/1435-xor-queries-of-a-subarray) |
@@ -1068,6 +1070,7 @@
 | [0513-find-bottom-left-tree-value](https://github.com/iamanujkumar/Leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/iamanujkumar/Leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0662-maximum-width-of-binary-tree](https://github.com/iamanujkumar/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/iamanujkumar/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/iamanujkumar/Leetcode/tree/master/0684-redundant-connection) |
 | [0787-sliding-puzzle](https://github.com/iamanujkumar/Leetcode/tree/master/0787-sliding-puzzle) |
 | [0794-swim-in-rising-water](https://github.com/iamanujkumar/Leetcode/tree/master/0794-swim-in-rising-water) |
@@ -1149,6 +1152,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/iamanujkumar/Leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/iamanujkumar/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/iamanujkumar/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/iamanujkumar/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/iamanujkumar/Leetcode/tree/master/0684-redundant-connection) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/iamanujkumar/Leetcode/tree/master/0776-n-ary-tree-postorder-traversal) |
 | [0794-swim-in-rising-water](https://github.com/iamanujkumar/Leetcode/tree/master/0794-swim-in-rising-water) |
