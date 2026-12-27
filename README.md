@@ -251,6 +251,7 @@
 | [3683-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/iamanujkumar/Leetcode/tree/master/3683-find-the-lexicographically-largest-string-from-the-box-i) |
 | [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/iamanujkumar/Leetcode/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
 | [3797-design-spreadsheet](https://github.com/iamanujkumar/Leetcode/tree/master/3797-design-spreadsheet) |
+| [3894-traffic-signal-color](https://github.com/iamanujkumar/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -564,6 +565,7 @@
 | [3682-count-the-number-of-arrays-with-k-matching-adjacent-elements](https://github.com/iamanujkumar/Leetcode/tree/master/3682-count-the-number-of-arrays-with-k-matching-adjacent-elements) |
 | [3744-minimum-operations-to-make-array-elements-zero](https://github.com/iamanujkumar/Leetcode/tree/master/3744-minimum-operations-to-make-array-elements-zero) |
 | [3886-sum-of-sortable-integers](https://github.com/iamanujkumar/Leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/iamanujkumar/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -1604,6 +1606,7 @@
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/iamanujkumar/Leetcode/tree/master/3555-final-array-state-after-k-multiplication-operations-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/iamanujkumar/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/iamanujkumar/Leetcode/tree/master/3600-find-the-k-th-character-in-string-game-i) |
+| [3894-traffic-signal-color](https://github.com/iamanujkumar/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Union Find
 |  |
 | ------- |
