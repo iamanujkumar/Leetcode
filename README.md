@@ -978,6 +978,7 @@
 | [3863-power-grid-maintenance](https://github.com/iamanujkumar/Leetcode/tree/master/3863-power-grid-maintenance) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/iamanujkumar/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/iamanujkumar/Leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/iamanujkumar/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -1695,6 +1696,7 @@
 | [3639-zero-array-transformation-i](https://github.com/iamanujkumar/Leetcode/tree/master/3639-zero-array-transformation-i) |
 | [3643-zero-array-transformation-ii](https://github.com/iamanujkumar/Leetcode/tree/master/3643-zero-array-transformation-ii) |
 | [3647-zero-array-transformation-iii](https://github.com/iamanujkumar/Leetcode/tree/master/3647-zero-array-transformation-iii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/iamanujkumar/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Linked List
 |  |
 | ------- |
