@@ -1872,6 +1872,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/iamanujkumar/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/iamanujkumar/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/iamanujkumar/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Directed Acyclic Graph
 |  |
